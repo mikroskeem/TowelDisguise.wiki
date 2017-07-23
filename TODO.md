@@ -1,4 +1,4 @@
-Flagwatchers:
+Flagwatcher interfaces:
 - ArrowWatcher
 - BatWatcher
 - BlazeWatcher
@@ -54,3 +54,6 @@ Flagwatchers:
 - ZombieWatcher
 - LivingWatcher
 - PlayerWatcher
+
+Implementations:
+- _Literally every implementation_
